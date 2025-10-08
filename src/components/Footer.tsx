@@ -1,5 +1,11 @@
 import { Link } from "react-router-dom";
 import { Facebook, Instagram, Mail, Phone } from "lucide-react";
+import instagram1 from "@/assets/instagram-1.png";
+import instagram2 from "@/assets/instagram-2.png";
+import instagram3 from "@/assets/instagram-3.png";
+import instagram4 from "@/assets/instagram-4.png";
+import instagram5 from "@/assets/instagram-5.png";
+import instagram6 from "@/assets/instagram-6.png";
 
 const Footer = () => {
   return (
@@ -8,10 +14,25 @@ const Footer = () => {
       <div className="border-b border-white/10 py-12">
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-7 gap-4">
-            {/* Placeholder for Instagram images */}
-            {[1, 2, 3, 4, 5, 6, 7].map((i) => (
-              <div key={i} className="aspect-square bg-white/10 rounded-lg"></div>
-            ))}
+            <div className="aspect-square bg-white/10 rounded-lg overflow-hidden">
+              <img src={instagram1} alt="Instagram post 1" className="w-full h-full object-cover" />
+            </div>
+            <div className="aspect-square bg-white/10 rounded-lg overflow-hidden">
+              <img src={instagram2} alt="Instagram post 2" className="w-full h-full object-cover" />
+            </div>
+            <div className="aspect-square bg-white/10 rounded-lg overflow-hidden">
+              <img src={instagram3} alt="Instagram post 3" className="w-full h-full object-cover" />
+            </div>
+            <div className="aspect-square bg-white/10 rounded-lg overflow-hidden">
+              <img src={instagram4} alt="Instagram post 4" className="w-full h-full object-cover" />
+            </div>
+            <div className="aspect-square bg-white/10 rounded-lg overflow-hidden">
+              <img src={instagram5} alt="Instagram post 5" className="w-full h-full object-cover" />
+            </div>
+            <div className="aspect-square bg-white/10 rounded-lg overflow-hidden">
+              <img src={instagram6} alt="Instagram post 6" className="w-full h-full object-cover" />
+            </div>
+            <div className="aspect-square bg-white/10 rounded-lg"></div>
           </div>
         </div>
       </div>
