@@ -1,15 +1,39 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { Menu, X, Mail, Phone, MapPin, Facebook, Instagram, Search } from "lucide-react";
 import { Button } from "@/components/ui/button";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
+  const [showTopBar, setShowTopBar] = useState(true);
+
+  useEffect(() => {
+    let lastScrollY = window.scrollY;
+
+    const handleScroll = () => {
+      const currentScrollY = window.scrollY;
+      
+      if (currentScrollY < 10) {
+        setShowTopBar(true);
+      } else if (currentScrollY > lastScrollY) {
+        setShowTopBar(false);
+      }
+      
+      lastScrollY = currentScrollY;
+    };
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   return (
-    <header className="fixed top-0 left-0 right-0 z-50 bg-background">
+    <header className="fixed top-0 left-0 right-0 z-50 bg-background transition-all duration-300">
       {/* Top bar */}
-      <div className="bg-muted/50 text-sm py-2 hidden lg:block">
+      <div 
+        className={`bg-muted/50 text-sm py-2 hidden lg:block transition-all duration-300 overflow-hidden ${
+          showTopBar ? 'max-h-20 opacity-100' : 'max-h-0 opacity-0'
+        }`}
+      >
         <div className="container mx-auto px-4">
           <div className="flex justify-between items-center">
             <div className="flex items-center gap-6">
