@@ -3,6 +3,8 @@ import Stats from "@/components/Stats";
 import Footer from "@/components/Footer";
 import { Button } from "@/components/ui/button";
 import { Anchor, Users, GraduationCap, Star, Target, Briefcase } from "lucide-react";
+import whyChooseUsBg from "@/assets/why-choose-us-hero-bg.jpg";
+import consultationImg from "@/assets/library-consultation.jpg";
 
 const WhyChooseUsPage = () => {
   const opportunities = [
@@ -20,9 +22,14 @@ const WhyChooseUsPage = () => {
       
       {/* Hero Section */}
       <section 
-        className="relative h-[400px] flex items-center justify-center bg-gradient-to-r from-primary/20 to-secondary/20"
+        className="relative h-[400px] flex items-center justify-center"
+        style={{
+          backgroundImage: `linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(${whyChooseUsBg})`,
+          backgroundSize: 'cover',
+          backgroundPosition: 'center'
+        }}
       >
-        <h1 className="text-5xl lg:text-6xl font-bold text-navy">Why Choose Us</h1>
+        <h1 className="text-5xl lg:text-6xl font-bold text-white">Why Choose Us</h1>
       </section>
 
       {/* Core Values Section */}
@@ -135,13 +142,12 @@ const WhyChooseUsPage = () => {
               </Button>
             </div>
             <div className="flex justify-center">
-              <div className="relative w-full aspect-[4/3] bg-muted/30 rounded-2xl overflow-hidden">
-                <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="text-center p-8">
-                    <GraduationCap className="h-32 w-32 text-primary mx-auto mb-4" />
-                    <p className="text-2xl font-bold text-navy">Expert Consultation</p>
-                  </div>
-                </div>
+              <div className="relative w-full aspect-[4/3] rounded-2xl overflow-hidden">
+                <img 
+                  src={consultationImg} 
+                  alt="Expert Consultation" 
+                  className="w-full h-full object-cover"
+                />
               </div>
             </div>
           </div>

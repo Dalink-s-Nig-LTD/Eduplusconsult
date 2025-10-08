@@ -128,7 +128,7 @@ const Navbar = () => {
                 </NavigationMenuList>
               </NavigationMenu>
 
-              <Link to="/news" className="text-foreground hover:text-primary transition-colors font-medium">
+              <Link to="/events" className="text-foreground hover:text-primary transition-colors font-medium">
                 News & Events
               </Link>
               <Link to="/blog" className="text-foreground hover:text-primary transition-colors font-medium">
@@ -161,13 +161,13 @@ const Navbar = () => {
                 <Link to="/about" className="text-foreground hover:text-primary transition-colors font-medium">
                   About
                 </Link>
-                <Link to="/courses" className="text-foreground hover:text-primary transition-colors font-medium">
-                  Our Courses
+                <Link to="/why-choose-us" className="text-foreground hover:text-primary transition-colors font-medium">
+                  Why Choose Us
                 </Link>
-                <Link to="/team" className="text-foreground hover:text-primary transition-colors font-medium">
-                  Team
+                <Link to="/testimonials" className="text-foreground hover:text-primary transition-colors font-medium">
+                  Testimonials
                 </Link>
-                <Link to="/news" className="text-foreground hover:text-primary transition-colors font-medium">
+                <Link to="/events" className="text-foreground hover:text-primary transition-colors font-medium">
                   News & Events
                 </Link>
                 <Link to="/blog" className="text-foreground hover:text-primary transition-colors font-medium">
