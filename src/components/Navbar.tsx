@@ -2,6 +2,14 @@ import { useState, useEffect } from "react";
 import { Link } from "react-router-dom";
 import { Menu, X, Mail, Phone, MapPin, Facebook, Instagram, Search } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import {
+  NavigationMenu,
+  NavigationMenuContent,
+  NavigationMenuItem,
+  NavigationMenuLink,
+  NavigationMenuList,
+  NavigationMenuTrigger,
+} from "@/components/ui/navigation-menu";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -74,25 +82,52 @@ const Navbar = () => {
             </Link>
 
             {/* Desktop Navigation */}
-            <div className="hidden lg:flex items-center gap-8">
+            <div className="hidden lg:flex items-center gap-6">
               <Link to="/" className="text-foreground hover:text-primary transition-colors font-medium">
                 Home
               </Link>
               <Link to="/about" className="text-foreground hover:text-primary transition-colors font-medium">
                 About
               </Link>
-              <div className="relative group">
-                <button className="text-foreground hover:text-primary transition-colors font-medium flex items-center gap-1">
-                  Our Courses
-                  <span className="text-xs">▼</span>
-                </button>
-              </div>
-              <div className="relative group">
-                <button className="text-foreground hover:text-primary transition-colors font-medium flex items-center gap-1">
-                  Team
-                  <span className="text-xs">▼</span>
-                </button>
-              </div>
+              
+              <NavigationMenu>
+                <NavigationMenuList>
+                  <NavigationMenuItem>
+                    <NavigationMenuTrigger className="text-foreground hover:text-primary font-medium">
+                      Our Courses
+                    </NavigationMenuTrigger>
+                    <NavigationMenuContent>
+                      <div className="w-48 p-2">
+                        <Link to="/why-choose-us">
+                          <NavigationMenuLink className="block px-4 py-2 hover:bg-accent rounded-md">
+                            Why Choose Us
+                          </NavigationMenuLink>
+                        </Link>
+                      </div>
+                    </NavigationMenuContent>
+                  </NavigationMenuItem>
+                </NavigationMenuList>
+              </NavigationMenu>
+
+              <NavigationMenu>
+                <NavigationMenuList>
+                  <NavigationMenuItem>
+                    <NavigationMenuTrigger className="text-foreground hover:text-primary font-medium">
+                      Team
+                    </NavigationMenuTrigger>
+                    <NavigationMenuContent>
+                      <div className="w-48 p-2">
+                        <Link to="/testimonials">
+                          <NavigationMenuLink className="block px-4 py-2 hover:bg-accent rounded-md">
+                            Testimonials
+                          </NavigationMenuLink>
+                        </Link>
+                      </div>
+                    </NavigationMenuContent>
+                  </NavigationMenuItem>
+                </NavigationMenuList>
+              </NavigationMenu>
+
               <Link to="/news" className="text-foreground hover:text-primary transition-colors font-medium">
                 News & Events
               </Link>
