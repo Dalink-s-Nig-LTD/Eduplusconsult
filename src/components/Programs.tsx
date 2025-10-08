@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
 import mbaImage from "@/assets/program-mba.jpg";
@@ -73,13 +74,15 @@ const Programs = () => {
 
         {/* See All Button */}
         <div className="text-center">
-          <Button 
-            variant="outline" 
-            size="lg"
-            className="px-12 py-6 rounded-full border-2 border-navy text-navy hover:bg-navy hover:text-white transition-all"
-          >
-            SEE ALL COURSES
-          </Button>
+          <Link to="/login">
+            <Button 
+              variant="outline" 
+              size="lg"
+              className="px-12 py-6 rounded-full border-2 border-navy text-navy hover:bg-navy hover:text-white transition-all"
+            >
+              SEE ALL COURSES
+            </Button>
+          </Link>
         </div>
       </div>
     </section>

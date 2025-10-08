@@ -14,11 +14,19 @@ const BlogPage = () => {
     },
     {
       category: "Education",
+      title: "Bachelor Of Fashion Designing",
+      author: "admin",
+      date: "September 19, 2021",
+      excerpt: "Fashion design is the art of applying design, aesthetics, clothing construction, and natural beauty to clothing and its accessories. It is influenced by culture and different trends, and has varied over time and place. \"A fashion designer creates [...]",
+      image: "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800&auto=format&fit=crop"
+    },
+    {
+      category: "Education",
       title: "Bachelor of Art & Science",
       author: "admin",
       date: "September 19, 2021",
       excerpt: "Bachelor of Arts from the bachelor's degree awarded for an undergraduate program in the arts. A Bachelor of Arts degree course is generally completed in three or four years, depending on the country and [...]",
-      image: "/placeholder.svg"
+      image: "https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=800&auto=format&fit=crop"
     },
     {
       category: "Education",
@@ -26,23 +34,15 @@ const BlogPage = () => {
       author: "admin",
       date: "September 19, 2021",
       excerpt: "Computer science is the study of algorithmic processes, computational machines, and computation itself. As a discipline, computer science spans a range of topics from theoretical studies of algorithms, computation, and information to the practical issues of implementing computational systems in hardware and software. Its [...]",
-      image: "/placeholder.svg"
-    },
-    {
-      category: "Education",
-      title: "Bachelor Of Fashion Designing",
-      author: "admin",
-      date: "September 19, 2021",
-      excerpt: "Fashion design is the art of applying design, aesthetics, clothing construction, and natural beauty to clothing and its accessories. It is influenced by culture and different trends, and has varied over time and place. A fashion designer creates designs for various fashion items.",
-      image: "/placeholder.svg"
+      image: "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800&auto=format&fit=crop"
     },
     {
       category: "Business • Education",
       title: "Master Of Business Administration",
       author: "admin",
       date: "September 19, 2021",
-      excerpt: "A Master of Business Administration (MBA) is a graduate degree focusing on business administration and investment management. The core courses in an MBA program cover various areas of business administration such as accounting, applied statistics, human resources, business administration and more.",
-      image: "/placeholder.svg"
+      excerpt: "A Master of Business Administration (MBA; also Master's in Business Administration) is a graduate degree focusing on business administration and investment management.The core courses in an MBA program cover various areas of business administration such as accounting, applied statistics, human resources, business [...]",
+      image: "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&auto=format&fit=crop"
     }
   ];
 

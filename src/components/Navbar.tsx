@@ -10,10 +10,12 @@ import {
   NavigationMenuList,
   NavigationMenuTrigger,
 } from "@/components/ui/navigation-menu";
+import SearchDialog from "@/components/SearchDialog";
 
 const Navbar = () => {
   const [isOpen, setIsOpen] = useState(false);
   const [showTopBar, setShowTopBar] = useState(true);
+  const [searchOpen, setSearchOpen] = useState(false);
 
   useEffect(() => {
     let lastScrollY = window.scrollY;
@@ -137,10 +139,15 @@ const Navbar = () => {
               <Link to="/contact" className="text-foreground hover:text-primary transition-colors font-medium">
                 Contact
               </Link>
-              <button className="text-foreground hover:text-primary transition-colors">
+              <button 
+                onClick={() => setSearchOpen(true)}
+                className="text-foreground hover:text-primary transition-colors"
+              >
                 <Search className="h-5 w-5" />
               </button>
             </div>
+
+            <SearchDialog open={searchOpen} onOpenChange={setSearchOpen} />
 
             {/* Mobile menu button */}
             <button

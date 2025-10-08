@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import aboutImage from "@/assets/about-img.jpg";
 
@@ -29,12 +30,14 @@ const About = () => {
             <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
               We are a team of education enthusiasts and advocates who want everyone to go to school and we are passionate about bridging the gap between a potential student and an institution, we are naturally fulfilled solving the education ignorant problem in our society, these are what birthed "Eduplus Consult".
             </p>
-            <Button 
-              size="lg"
-              className="bg-primary hover:bg-primary/90 text-primary-foreground px-10 py-6 rounded-full"
-            >
-              LEARN MORE
-            </Button>
+            <Link to="/login">
+              <Button 
+                size="lg"
+                className="bg-primary hover:bg-primary/90 text-primary-foreground px-10 py-6 rounded-full"
+              >
+                LEARN MORE
+              </Button>
+            </Link>
           </div>
         </div>
       </div>

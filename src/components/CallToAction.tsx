@@ -1,3 +1,4 @@
+import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import ctaBg from "@/assets/cta-bg.jpg";
 
@@ -24,19 +25,23 @@ const CallToAction = () => {
             Eduplus Consult has successfully assisted over 5000 students in getting admission home and abroad.....while proffering world class solutions to your educational challenges.
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
-            <Button 
-              size="lg"
-              className="bg-primary hover:bg-primary/90 text-primary-foreground px-12 py-6 rounded-full text-lg"
-            >
-              APPLY NOW
-            </Button>
-            <Button 
-              size="lg"
-              variant="outline"
-              className="border-2 border-white text-white hover:bg-white hover:text-navy px-12 py-6 rounded-full text-lg"
-            >
-              VIEW DETAILS
-            </Button>
+            <Link to="/login">
+              <Button 
+                size="lg"
+                className="bg-primary hover:bg-primary/90 text-primary-foreground px-12 py-6 rounded-full text-lg"
+              >
+                APPLY NOW
+              </Button>
+            </Link>
+            <Link to="/admin">
+              <Button 
+                size="lg"
+                variant="outline"
+                className="border-2 border-white text-white hover:bg-white hover:text-navy px-12 py-6 rounded-full text-lg"
+              >
+                VIEW DETAILS
+              </Button>
+            </Link>
           </div>
         </div>
       </div>
